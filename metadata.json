@@ -1,0 +1,5 @@
+{
+  "name": "Chef Laziz - Authentic Emirati Restaurant Abu Dhabi",
+  "description": "Authentic Emirati and Middle Eastern restaurant in Mushrif Mall, Abu Dhabi, serving traditional Lebanese BBQ, Shawarma, and Arabic delicacies since 2013.",
+  "requestFramePermissions": ["geolocation"]
+}
